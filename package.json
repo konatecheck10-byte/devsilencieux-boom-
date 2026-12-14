@@ -1,8 +1,8 @@
 
 {
-  "name": "silent-boom",
+  "name": "devsilencieux-boom",
   "version": "1.0.0",
-  "description": "Simulateur de messages fictifs",
+  "description": "Simulateur de messages harcèlement sexuelle",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
